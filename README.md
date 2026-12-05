@@ -1,9 +1,9 @@
 # TechPrepKMP — Cross-Platform Technical Interview & CV Verification Studio
 
-[![Kotlin](https://shields.io)](https://kotlinlang.org)
-[![Compose Multiplatform](https://shields.io)](https://jetbrains.com)
-[![Ktor](https://shields.io)](https://ktor.io)
-[![License: MIT](https://shields.io)](LICENSE)
+[![Kotlin]](https://kotlinlang.org)
+[![Compose Multiplatform]](https://jetbrains.com)
+[![Ktor]](https://ktor.io)
+[![License: MIT]](LICENSE)
 
 **TechPrepKMP** is a full-stack **Kotlin Multiplatform (KMP)** ecosystem built for the **Kotlin Multiplatform Contest**. It bridges the gap between algorithmic problem-solving, real-time verbal interview communication, and verifiable resume claims by uniting a **Compose Multiplatform Desktop Studio**, an **Android Mobile Voice Companion**, and a **Ktor Sync & Evaluation Backend**.
 
